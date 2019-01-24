@@ -39,9 +39,9 @@ js och det nya sättet
 ## 18-12-06
 
 #### Vad har jag gjort idag?
-skiss
+Idag fick vi vårat tema till hemsidan vilket var jul-tema. Så denna lektion har jag både bestämt vilken typ av julsida av vill ha och börjat skissa på mina sidor. Det gick faktiskt väldigt bra då jag blev klar med alla mina skisser. 
 
 #### Vad gick dåligt idag?
-github
+Det som gick dåligt idag var github så jag inte riktigt fattar hur det fungerar. Annars så tycker jag att allt annat gick bra.  
 
 #### Vad ska jag göra nästa vecka?
