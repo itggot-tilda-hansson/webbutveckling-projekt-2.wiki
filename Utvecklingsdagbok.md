@@ -14,7 +14,8 @@ Göra från mobil till desktop, ändra bilder och fonts.
 ## 19-01-17
 
 ### Vad har jag gjort idag?
-Idag har jag börjar på på "gör så här" sidan.
+Idag har jag börjar på på "gör så här" sidan och lagt in bilder på alla bakverk på min startsidan. På min "gör så här" sida hade jag planerat att använda mer js men det har inte gått som jag planerat
+
 
 ### Vad gick dåligt idag? 
 js och att få allt som jag vill och min margin fungerar inte. Fick även inte min text och mina lister att göra som jag vill då när jag ändrar på en blir alla samma storlek som jag inte ville. 
@@ -27,21 +28,24 @@ fortsatta med alla andra så gör du sidor och ändra bilder och färger på min
 
 ## 19-01-09
 
-#### Vad har jag gjort idag?
-kodat och js meny börjat på att göra sida 
+### Vad har jag gjort idag?
+Idag har jag börjat med min sida. Jag valde att börja med min startsida och gjorde min header,footer och min main del för mobilsidan. Min main är lite mindre än min body vilket gör att jag kan lägga en bakgrundsfärg. I min main lägger jag först en box som är 80x80 pixlar där en bild på bakverket ska ligga och på samma baslinje en till box där det ska stå vilket bakverket är. Valde att göra 6 rader med bild/text boxar. Har även idag lagt till en menu ikon på min header och försökt mig på lite js. 
 
-#### Vad gick dåligt idag?
+### Vad gick dåligt idag?
 js och det nya sättet
+Det som gick dåligt idag var att arbeta med det nya sätter mer erb då jag inte riktigt fattar hur man gör valde jag att fortsätta med de gamla sätter. Har även idag haft problem med js då jag vill programmera en menu. Lyckades typ det att fungera. 
 
-#### Vad ska jag göra nästa vecka?
+### Vad ska jag göra nästa vecka?
+Fortsätta med resten av sidorna.  
 
 
 ## 18-12-06
 
-#### Vad har jag gjort idag?
+### Vad har jag gjort idag?
 Idag fick vi vårat tema till hemsidan vilket var jul-tema. Så denna lektion har jag både bestämt vilken typ av julsida av vill ha och börjat skissa på mina sidor. Det gick faktiskt väldigt bra då jag blev klar med alla mina skisser. 
 
 #### Vad gick dåligt idag?
 Det som gick dåligt idag var github så jag inte riktigt fattar hur det fungerar. Annars så tycker jag att allt annat gick bra.  
 
 #### Vad ska jag göra nästa vecka?
+Nästa vecka ska jag börja med att skriva koden till min sida. 
