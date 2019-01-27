@@ -4,7 +4,7 @@
 Idag är det sista dagen att jobba med min julsida så idag har jag försökt att anpassa min sida till desktop.
 
 ### Vad gick dåligt idag?
-Det känns som att inte så mycket gick bra idag då alla mina bilder och hela mitt grid är anpassat till mobil. Vet inte hur jag ska löst de problemet då det känns som att man måste göra om allt på nytt typ. Så just nu ser min mobilversion bra ut och bilder, text och layout är anpassat för de medans min desktopversion inte alls set bra ut och blev inte alls vad jag hade tänkt. Min head bild är liten, bilderna på alla recept är små och min layout på mina "gör så här" sidor set inte alls bra ut. Försökte lösa detta genom att göra ett nytt grid men får det inte att fungera. Sedan när jag ska spela in min shareX film så lyckas jag inte med de heller..  
+Det känns som att inte så mycket gick bra idag då alla mina bilder och hela mitt grid är anpassat till mobil. Vet inte hur jag ska löst de problemet då det känns som att man måste göra om allt på nytt typ. Så just nu ser min mobilversion bra ut och bilder, text och layout är anpassat för de medans min desktopversion inte alls set bra ut och blev inte alls vad jag hade tänkt. Min head bild är liten, bilderna på alla recept är små och min layout på mina "gör så här" sidor set inte alls bra ut. Försökte lösa detta genom att göra ett nytt grid men får det inte att fungera så det får se ut så.  
 
 ## 19-01-24
 
